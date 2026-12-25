@@ -3,7 +3,7 @@ import { join } from 'node:path';
 
 export default {
   options: ['has', 'min'],
-  help: 'json:path | has items.0.price | min 10 -- the JSON at path parses, has that dotted field, and its list has at least min entries',
+  help: ['json:path | has items.0.price | min 10', 'the JSON at path parses, has that dotted field, and its list has at least min entries'],
 
   async look({ at, has, min }, { root, span }) {
     let data;
